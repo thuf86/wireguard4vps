@@ -1,3 +1,17 @@
+# 🔐 WireGuard for VPS — Interface de administração
+
+![Tecnologia](https://img.shields.io/badge/Tecnologia-WireGuard-blue) ![Integração](https://img.shields.io/badge/Integra%C3%A7%C3%A3o-Debian-green) ![Resumo](https://img.shields.io/badge/Resumo-PT--BR-yellow)
+
+## 🎯 Visão geral
+
+Interface gráfica e instalador para WireGuard em VPS. A documentação original descreve uma versão alpha para Debian 11; revise os riscos antes de usar.
+
+> Apresentação complementar em português. A documentação original, seus créditos e referências estão preservados abaixo. Os procedimentos de instalação não foram revalidados nesta revisão documental.
+
+---
+
+## 📚 Documentação original
+
 # wireguard4vps
 
 
